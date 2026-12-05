@@ -1,0 +1,19 @@
+Hány Celsius fok van most Budapesten?
+
+
+Budapesten milyen repülőterek vannak?
+
+
+
+Ferihegyen (Liszt Ferenc repülőtér) milyen most a szél és a látás a METAR szerint, melyik futópálya illik jobban a jelenlegi szélirányhoz, hány repülőgép van most a repülőtér 30 tengeri mérföldes körzetében, és milyen szél várható holnap délelőtt kb. 3000 méter magasan a repülőtér felett?
+
+
+Milyen most az idő a bécsi repülőtéren (LOWW), és mit mond a mai előrejelzés délutánra?
+Most: get_metar("LOWW") + get_taf("LOWW")
+Összevonás: get_airport_weather("LOWW")
+
+
+Hány fok van most Szegeden, és milyen idő várható a következő 3 napban?
+Most: geocode + get_current_weather + get_daily_forecast
+Összevonás után: geocode + get_forecast(range="daily", days=3)
+
